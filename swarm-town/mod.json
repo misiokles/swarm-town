@@ -3,12 +3,15 @@
 	"description" : "Zerg Town based on Blizzard's Starcraft game.",
 	"author" : "Runawayq, acidchalk, zeryss. Assets by Blizzard Entertainment.",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "0.21",
+	"version" : "0.22",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.22" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST."
+		],
 		"0.21" : [
 			"Updated to vcmi-1.8 format"
 		],
